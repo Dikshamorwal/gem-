@@ -1,0 +1,174 @@
+Created At: 2026-07-31T09:31:36Z
+Completed At: 2026-07-31T09:31:38Z
+
+				The command failed with exit code: 1
+				Output:
+				<truncated 1861 lines>
+span><a href="solutions.html#infra-solutions" class="hover:text-white transition
+-colors">IT Infrastructure</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#networking-solutions" class="hover:text-white trans
+ition-colors">Networking Solutions</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#ai-solutions" class="hover:text-white transition-co
+lors">AI Solutions</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#cctv-solutions" class="hover:text-white transition-
+colors">CCTV & Security</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#digital-workplace-solutions" class="hover:text-whit
+e transition-colors">Digital Workplace</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#communication-solutions" class="hover:text-white tr
+ansition-colors">Communication Solutions</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#amc-services" class="hover:text-white transition-co
+lors">Managed IT Services</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#cloud-solutions" class="hover:text-white transition
+-colors">Cloud & Data Center</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#cyber-security-solutions" class="hover:text-white t
+ransition-colors">Cyber Security</a></li>
++            <li class="flex items-center gap-2"><span class="text-blue-500">•</
+span><a href="solutions.html#data-management-solutions" class="hover:text-white
+transition-colors">Data Management</a></li>
++          </ul>
++        </div>
++
++        <!-- Why Choose Us -->
++        <div class="space-y-4">
++          <h4 class="text-white font-extrabold text-xs tracking-wider uppercase
+ border-b border-slate-800 pb-2">Why Choose Us</h4>
++          <ul class="space-y-2.5 text-xs font-medium">
++            <li class="flex items-start gap-2"><span class="text-emerald-500
++            <li class="flex items-start gap-2"><span class="text-emerald-500 fo
+nt-bold">✔</span> <span>GeM Registered</span></li>
++            <li class="flex items-start gap-2"><span class="text-emerald-500 fo
+nt-bold">✔</span> <span>10+ Years Experience</span></li>
++            <li class="flex items-start gap-2"><span class="text-emerald-500 fo
+nt-bold">✔</span> <span>500+ Happy Clients</span></li>
++            <li class="flex items-start gap-2"><span class="text-emerald-500 fo
+nt-bold">✔</span> <span>1000+ Projects</span></li>
++            <li class="flex items-start gap-2"><span class="text-emerald-500 fo
+nt-bold">✔</span> <span>24×7 Technical Support</span></li>
++          </ul>
++        </div>
++
++        <!-- Contact Us -->
++        <div class="space-y-4">
++          <h4 class="text-white font-extrabold text-xs tracking-wider uppercase
+ border-b border-slate-800 pb-2">Contact Us</h4>
++          <ul class="space-y-2.5 text-xs font-medium">
++            <li class="flex items-start gap-2.5">
++              <span class="text-xs">📍</span>
++              <span>Ghaziabad, Uttar Pradesh</span>
++            </li>
++            <li class="flex items-center gap-2.5">
++              <span class="text-xs">📞</span>
++              <a href="tel:+918077201234" class="hover:text-white transition-co
+lors">+91 80772 01234</a>
++            </li>
++            <li class="flex items-center gap-2.5">
++              <span class="text-xs">✉️</span>
++              <a href="mailto:info@salientsystems.in" class="hover:text-white t
+ransition-colors">info@salientsystems.in</a>
++            </li>
++            <li class="flex items-start gap-2.5">
++              <span class="text-xs">🌐</span>
++              <span>PAN India Services</span>
++            </li>
++            <li class="flex items-center gap-2.5">
++              <span class="text-[14px] leading-none">💬</span>
++              <a href="https://wa.me/918077201234" target="_blank" class="hover
+:text-emerald-400 transition-colors">WhatsApp Support</a>
++            </li>
++          </ul>
++        </div>
++      </div>
++
++      <hr class="border-slate-800/80 my-10">
++
++      <!-- 4. Technology Partners -->
++      <div class="text-center space-y-4 mb-14">
++        <h4 class="text-xs font-extrabold text-white uppercase tracking-widest"
+>Our Technology Partners</h4>
++        <div class="flex flex-wrap justify-center items-center gap-x-6 gap-y-3
+text-xs font-bold text-slate-500">
++          <span class="hover:text-slate-300 transition-colors">Dell</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">HP</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">Lenovo</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">ASUS</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">Epson</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">Dahua</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">CP Plus</span>
++          <span class="text-slate-700">•</span>
++          <span class="hover:text-slate-300 transition-colors">Zebronics</span>
++        </div>
++      </div>
++
++      <hr class="border-slate-800/80 my-10">
++
++      <!-- 5. Key Highlights Grid -->
++      <div class="grid grid-cols-2 md:grid-cols-6 gap-4 text-center text-xs fon
+t-bold text-slate-300 mb-14">
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">🛡️</span>
++          <span>GeM Vendor</span>
++        </div>
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">🏆</span>
++          <span>10+ Years Expe
++          <span>10+ Years Experience</span>
++        </div>
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">👥</span>
++          <span>500+ Happy Clients</span>
++        </div>
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">📦</span>
++          <span>1000+ Projects</span>
++        </div>
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">🌐</span>
++          <span>PAN India Support</span>
++        </div>
++        <div class="flex flex-col items-center justify-center p-3 bg-[#0a1d37]/
+35 border border-slate-800/50 rounded-xl">
++          <span class="text-lg mb-1">⏰</span>
++          <span>24×7 Assistance</span>
++        </div>
++      </div>
++
++      <hr class="border-slate-800/80 my-10">
++
++      <!-- 6. Bottom Links & Copyright -->
++      <div class="flex flex-col sm:flex-row justify-between items-center gap-4
+text-xs font-medium text-slate-500">
++        <div class="flex gap-4">
++          <a href="#" class="hover:text-slate-300 transition-colors">Privacy Po
+licy</a>
++          <span>|</span>
++          <a href="#" class="hover:text-slate-300 transition-colors">Terms & Co
+nditions</a>
++          <span>|</span>
++          <a href="sitemap.xml" class="hover:text-slate-300 transition-colors">
+Sitemap</a>
++        </div>
++        <div>
++          © 2026 Salient Systems Pvt Ltd. All Rights Reserved.
+         </div>
+       </div>
+
+

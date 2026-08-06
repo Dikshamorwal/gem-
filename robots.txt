@@ -1,0 +1,6 @@
+# robots.txt for ABC IT Solutions (GeM IT Equipment Supplier)
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://www.abctsolutions.co.in/sitemap.xml
